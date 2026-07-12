@@ -111,6 +111,13 @@ h2{font-size:clamp(1.7rem,4vw,2.4rem);font-weight:700;letter-spacing:-.01em}
 .tag{font-family:var(--font-mono);font-size:11.5px;color:var(--accent);background:var(--accent-dim);
   border:1px solid rgba(34,197,94,.25);border-radius:4px;padding:3px 9px}
 
+/* achievements log */
+.wins{display:flex;flex-direction:column;gap:12px;font-family:var(--font-mono)}
+.win{display:flex;gap:var(--s2);align-items:baseline;background:var(--surface);border:1px solid var(--border);
+  border-left:3px solid var(--accent);border-radius:8px;padding:14px var(--s3);font-size:14px}
+.win .w-date{color:var(--accent);font-size:12px;white-space:nowrap}
+.win .w-text{color:var(--text)}
+
 /* experience / education timeline */
 .timeline{border-left:1px solid var(--border);margin-left:6px;padding-left:var(--s4);display:flex;flex-direction:column;gap:var(--s4)}
 .t-item{position:relative}
@@ -211,47 +218,17 @@ footer .prompt{color:var(--accent)}
   </div>
 </section>
 
+<section id="wins">
+  <div class="container">
+    <div class="sec-head reveal"><div class="sec-cmd">tail -f wins.log</div><h2>Recent Wins</h2></div>
+    <div class="wins" id="wins-list"></div>
+  </div>
+</section>
+
 <section id="projects">
   <div class="container">
     <div class="sec-head reveal"><div class="sec-cmd">ls -la ~/projects</div><h2>Projects</h2></div>
-    <div class="cards">
-      <article class="card reveal">
-        <div class="card-top">
-          <div class="card-icon"><svg fill="none" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 12h4l2-7 4 14 2-7h6"/></svg></div>
-          <span class="card-date">Spring 2025</span>
-        </div>
-        <h3>Network Traffic Security Analysis — M.S. Capstone (CYB 5900)</h3>
-        <p>Semester-long project: captured and examined live network traffic to identify anomalous and potentially malicious activity; documented findings with defensive recommendations. Earned grade A.</p>
-        <div class="tags"><span class="tag">Wireshark</span><span class="tag">Traffic Analysis</span><span class="tag">Threat Detection</span></div>
-      </article>
-      <article class="card reveal">
-        <div class="card-top">
-          <div class="card-icon"><svg fill="none" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8.6 8.6a8 8 0 0111.4 0M5.7 11.5a12 12 0 0117.2 0M11.5 14.4a4 4 0 015.7 0M14.3 17.3l.01 0" transform="translate(-2.3 -1.5)"/></svg></div>
-          <span class="card-date">2025</span>
-        </div>
-        <h3>Hawk — Handheld Wi-Fi Security Research Tool</h3>
-        <p>Pocket-sized e-ink Wi-Fi scanner on embedded Linux (Pwnagotchi-based) with multi-adapter 2.4/5 GHz support, custom Python plugins — passive scanning, capture packaging/export, plugin updater with rollback — plus watchdog/recovery tooling. Tested exclusively on owned lab networks.</p>
-        <div class="tags"><span class="tag">Embedded Linux</span><span class="tag">Python</span><span class="tag">802.11</span><span class="tag">Hardware</span></div>
-      </article>
-      <article class="card reveal">
-        <div class="card-top">
-          <div class="card-icon"><svg fill="none" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3l7 4v5c0 4.4-3 8.4-7 9.5C8 20.4 5 16.4 5 12V7l7-4z"/><path stroke-linecap="round" stroke-linejoin="round" d="M9.5 12l2 2 3.5-4"/></svg></div>
-          <span class="card-date">Fall 2024</span>
-        </div>
-        <h3>Ethical Hacking Lab Work (MIS 4860)</h3>
-        <p>Vulnerability scanning and penetration-testing exercises in isolated lab environments using Nmap and Wireshark; documented exploited weaknesses and mitigations.</p>
-        <div class="tags"><span class="tag">Nmap</span><span class="tag">Pentesting</span><span class="tag">Vuln Assessment</span></div>
-      </article>
-      <article class="card reveal">
-        <div class="card-top">
-          <div class="card-icon"><svg fill="none" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 5h16v11H4zM2 19h20M9 8l-2 2.5L9 13M15 8l2 2.5L15 13"/></svg></div>
-          <span class="card-date">2022 – 2023</span>
-        </div>
-        <h3>B.Tech Capstone — Web Application Development</h3>
-        <p>Designed and built a web application across a two-semester capstone at JNTU/SRIIT. Earned A+ in both phases — the highest grades of the degree.</p>
-        <div class="tags"><span class="tag">Java</span><span class="tag">Back-end</span><span class="tag">SQL</span></div>
-      </article>
-    </div>
+    <div class="cards" id="cards-projects"></div>
   </div>
 </section>
 
@@ -292,30 +269,8 @@ footer .prompt{color:var(--accent)}
 <section id="skills">
   <div class="container">
     <div class="sec-head reveal"><div class="sec-cmd">./list_skills --all</div><h2>Skills</h2></div>
-    <div class="skill-groups">
-      <div class="skill-group reveal">
-        <h3>Security</h3>
-        <div class="tags"><span class="tag">Incident Response</span><span class="tag">Network Traffic Analysis</span><span class="tag">Vulnerability Assessment</span><span class="tag">Security Monitoring</span></div>
-      </div>
-      <div class="skill-group reveal">
-        <h3>Tools</h3>
-        <div class="tags"><span class="tag">Wireshark</span><span class="tag">Nmap</span><span class="tag">Linux CLI</span><span class="tag">SQL</span></div>
-      </div>
-      <div class="skill-group reveal">
-        <h3>Programming</h3>
-        <div class="tags"><span class="tag">Python</span><span class="tag">Java</span><span class="tag">Back-end Web Dev</span></div>
-      </div>
-    </div>
-    <div class="cert-list" style="margin-top:var(--s4)">
-      <div class="cert reveal">
-        <svg fill="none" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 15a5 5 0 100-10 5 5 0 000 10zM8.5 14l-1.5 7 5-3 5 3-1.5-7"/></svg>
-        <div><div class="c-name">Introduction to Cybersecurity Tools &amp; Cyber Attacks</div><div class="c-src">Coursera — Credly-verified</div></div>
-      </div>
-      <div class="cert reveal">
-        <svg fill="none" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 15a5 5 0 100-10 5 5 0 000 10zM8.5 14l-1.5 7 5-3 5 3-1.5-7"/></svg>
-        <div><div class="c-name">Google Data Analytics — 4 courses completed</div><div class="c-src">Coursera — Foundations · Ask Questions · Prepare Data · Analyze Data</div></div>
-      </div>
-    </div>
+    <div class="skill-groups" id="skill-groups"></div>
+    <div class="cert-list" id="cert-list" style="margin-top:var(--s4)"></div>
   </div>
 </section>
 
@@ -482,11 +437,54 @@ if (reduced) {
   frame();
 }
 
-// ---- scroll reveals ----
-const io = new IntersectionObserver(entries => {
-  for (const e of entries) if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
-}, {threshold: 0.12});
-document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+// ---- content from content.json (the "backend": edit content.json on GitHub -> site updates) ----
+const ICONS = {
+  network: '<path stroke-linecap="round" stroke-linejoin="round" d="M3 12h4l2-7 4 14 2-7h6"/>',
+  wifi: '<path stroke-linecap="round" stroke-linejoin="round" d="M2.5 8.5a14 14 0 0119 0M5.5 11.5a10 10 0 0113 0M8.5 14.5a6 6 0 017 0M12 18l.01 0"/>',
+  shield: '<path stroke-linecap="round" stroke-linejoin="round" d="M12 3l7 4v5c0 4.4-3 8.4-7 9.5C8 20.4 5 16.4 5 12V7l7-4z"/><path stroke-linecap="round" stroke-linejoin="round" d="M9.5 12l2 2 3.5-4"/>',
+  code: '<path stroke-linecap="round" stroke-linejoin="round" d="M4 5h16v11H4zM2 19h20M9 8l-2 2.5L9 13M15 8l2 2.5L15 13"/>',
+  trophy: '<path stroke-linecap="round" stroke-linejoin="round" d="M8 4h8v5a4 4 0 01-8 0V4zM8 5H5a3 3 0 003 4M16 5h3a3 3 0 01-3 4M12 13v4M8 21h8M9 17h6"/>',
+  cert: '<path stroke-linecap="round" stroke-linejoin="round" d="M12 15a5 5 0 100-10 5 5 0 000 10zM8.5 14l-1.5 7 5-3 5 3-1.5-7"/>'
+};
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+
+async function renderContent() {
+  const c = await (await fetch('content.json', {cache:'no-cache'})).json();
+
+  document.getElementById('wins-list').innerHTML = c.achievements.map(a =>
+    `<div class="win reveal"><span class="w-date">[${esc(a.date)}]</span><span class="w-text">${esc(a.text)}</span></div>`).join('');
+
+  document.getElementById('cards-projects').innerHTML = c.projects.map(p => `
+    <article class="card reveal">
+      <div class="card-top">
+        <div class="card-icon"><svg fill="none" stroke-width="1.8" viewBox="0 0 24 24">${ICONS[p.icon] || ICONS.code}</svg></div>
+        <span class="card-date">${esc(p.date)}</span>
+      </div>
+      <h3>${esc(p.title)}</h3>
+      <p>${esc(p.description)}</p>
+      <div class="tags">${p.tags.map(t => `<span class="tag">${esc(t)}</span>`).join('')}</div>
+    </article>`).join('');
+
+  document.getElementById('skill-groups').innerHTML = Object.entries(c.skills).map(([group, items]) => `
+    <div class="skill-group reveal">
+      <h3>${esc(group)}</h3>
+      <div class="tags">${items.map(t => `<span class="tag">${esc(t)}</span>`).join('')}</div>
+    </div>`).join('');
+
+  document.getElementById('cert-list').innerHTML = c.certifications.map(cert => `
+    <div class="cert reveal">
+      <svg fill="none" stroke-width="1.8" viewBox="0 0 24 24">${ICONS.cert}</svg>
+      <div><div class="c-name">${esc(cert.name)}</div><div class="c-src">${esc(cert.source)}</div></div>
+    </div>`).join('');
+}
+
+// ---- scroll reveals (after content renders so new nodes are observed) ----
+renderContent().catch(console.error).finally(() => {
+  const io = new IntersectionObserver(entries => {
+    for (const e of entries) if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+  }, {threshold: 0.12});
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+});
 </script>
 </body>
 </html>

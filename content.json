@@ -1,0 +1,52 @@
+{
+  "_help": "EDIT THIS FILE TO UPDATE THE SITE. On github.com: open content.json, click the pencil, edit, Commit changes. Live in ~1 minute. Icons available: network, wifi, shield, code, trophy, cert",
+
+  "achievements": [
+    { "date": "2026-07", "text": "Launched this portfolio — live 3D network-traffic visualization built with Three.js." },
+    { "date": "2025-11", "text": "Published Hawk, a handheld Wi-Fi security research tool, on LinkedIn." },
+    { "date": "2025-05", "text": "Awarded M.S. in Cybersecurity, Eastern Illinois University." },
+    { "date": "2025-05", "text": "Earned grade A on network traffic security analysis capstone (CYB 5900)." }
+  ],
+
+  "projects": [
+    {
+      "title": "Network Traffic Security Analysis — M.S. Capstone (CYB 5900)",
+      "date": "Spring 2025",
+      "icon": "network",
+      "description": "Semester-long project: captured and examined live network traffic to identify anomalous and potentially malicious activity; documented findings with defensive recommendations. Earned grade A.",
+      "tags": ["Wireshark", "Traffic Analysis", "Threat Detection"]
+    },
+    {
+      "title": "Hawk — Handheld Wi-Fi Security Research Tool",
+      "date": "2025",
+      "icon": "wifi",
+      "description": "Pocket-sized e-ink Wi-Fi scanner on embedded Linux (Pwnagotchi-based) with multi-adapter 2.4/5 GHz support, custom Python plugins — passive scanning, capture packaging/export, plugin updater with rollback — plus watchdog/recovery tooling. Tested exclusively on owned lab networks.",
+      "tags": ["Embedded Linux", "Python", "802.11", "Hardware"]
+    },
+    {
+      "title": "Ethical Hacking Lab Work (MIS 4860)",
+      "date": "Fall 2024",
+      "icon": "shield",
+      "description": "Vulnerability scanning and penetration-testing exercises in isolated lab environments using Nmap and Wireshark; documented exploited weaknesses and mitigations.",
+      "tags": ["Nmap", "Pentesting", "Vuln Assessment"]
+    },
+    {
+      "title": "B.Tech Capstone — Web Application Development",
+      "date": "2022 – 2023",
+      "icon": "code",
+      "description": "Designed and built a web application across a two-semester capstone at JNTU/SRIIT. Earned A+ in both phases — the highest grades of the degree.",
+      "tags": ["Java", "Back-end", "SQL"]
+    }
+  ],
+
+  "skills": {
+    "Security": ["Incident Response", "Network Traffic Analysis", "Vulnerability Assessment", "Security Monitoring"],
+    "Tools": ["Wireshark", "Nmap", "Linux CLI", "SQL"],
+    "Programming": ["Python", "Java", "Back-end Web Dev"]
+  },
+
+  "certifications": [
+    { "name": "Introduction to Cybersecurity Tools & Cyber Attacks", "source": "Coursera — Credly-verified" },
+    { "name": "Google Data Analytics — 4 courses completed", "source": "Coursera — Foundations · Ask Questions · Prepare Data · Analyze Data" }
+  ]
+}
