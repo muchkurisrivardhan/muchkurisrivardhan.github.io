@@ -115,9 +115,12 @@
   ],
 
   "skills": {
-    "Security": ["Incident Response", "Network Traffic Analysis", "Vulnerability Assessment", "Security Monitoring"],
-    "Tools": ["Wireshark", "Nmap", "Linux CLI", "SQL", "Pi-hole", "Docker", "Raspberry Pi", "Git / GitHub Actions"],
-    "Programming": ["Python", "Java", "C# / .NET", "TypeScript", "JavaScript", "Swift", "PowerShell", "Back-end Web Dev"]
+    "Security": ["Incident Response", "Network Traffic Analysis", "Vulnerability Assessment", "Penetration Testing (lab)", "Security Monitoring", "Wi-Fi / 802.11 Research", "DNS Filtering & Privacy Hardening", "IoT Device Hardening", "Cyber Fraud Response"],
+    "Networking & Infrastructure": ["Pi-hole", "Unbound DNS", "Docker Compose", "Prometheus", "Grafana", "Raspberry Pi", "Linux Administration", "SSH", "Home-lab Networking"],
+    "Languages": ["Python", "C#", "Java", "TypeScript", "JavaScript", "Swift", "SQL", "PowerShell", "Bash", "Batch"],
+    "Frameworks & Platforms": [".NET / WPF", "Windows Desktop Apps", "SwiftUI", "iOS / CarPlay", "Vite", "Three.js", "LG webOS Apps", "Back-end Web Dev"],
+    "AI & LLMs": ["whisper.cpp", "llama.cpp", "Local / On-device AI", "Prompt Engineering", "LLM API Integration", "Knowledge Ingestion & Search"],
+    "Tools": ["Wireshark", "Nmap", "Git", "GitHub Actions CI", "GitHub Pages", "ADB", "Linux CLI", "Obsidian"]
   },
 
   "certifications": [
