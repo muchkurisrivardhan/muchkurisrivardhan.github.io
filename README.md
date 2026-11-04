@@ -30,11 +30,15 @@ Add a block at the TOP of the `"projects"` list:
   "date": "2026",
   "icon": "network",
   "description": "One or two sentences about what it does.",
-  "tags": ["Python", "Scapy", "Detection"]
+  "tags": ["Python", "Scapy", "Detection"],
+  "link": "https://github.com/muchkurisrivardhan/pcap-triage",
+  "demo": "https://muchkurisrivardhan.github.io/pcap-triage/"
 },
 ```
 
 Icons available: `network`, `wifi`, `shield`, `code`, `trophy`, `cert`
+
+`link` (source button) and `demo` (live button) are optional; leave them out if there is none.
 
 ### Recipe: add a skill or certification
 
