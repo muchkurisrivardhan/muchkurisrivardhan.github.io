@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vardhan AI Services | AI Tools for Local Businesses</title>
+  <meta name="description" content="We set up AI tools for local businesses in Champaign-Urbana: AI call answering, missed-call text-back, online ordering, booking, and review automation.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary: #1a56db;
+      --primary-dark: #1e40af;
+      --bg: #0f172a;
+      --bg-card: #1e293b;
+      --text: #f1f5f9;
+      --text-muted: #94a3b8;
+      --accent: #22d3ee;
+      --border: #334155;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .container { max-width: 1100px; margin: 0 auto; padding: 0 24px; }
+    
+    /* Header */
+    header {
+      padding: 20px 0;
+      border-bottom: 1px solid var(--border);
+    }
+    .header-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .logo {
+      font-weight: 700;
+      font-size: 1.25rem;
+      color: var(--text);
+      text-decoration: none;
+    }
+    .logo span { color: var(--accent); }
+    .nav-link {
+      color: var(--text);
+      text-decoration: none;
+      padding: 10px 20px;
+      background: var(--primary);
+      border-radius: 8px;
+      font-weight: 500;
+      transition: background 0.2s;
+    }
+    .nav-link:hover { background: var(--primary-dark); }
+
+    /* Hero */
+    .hero {
+      padding: 100px 0 80px;
+      text-align: center;
+    }
+    .hero h1 {
+      font-size: clamp(2rem, 5vw, 3.5rem);
+      font-weight: 700;
+      margin-bottom: 24px;
+      line-height: 1.2;
+    }
+    .hero h1 span { color: var(--accent); }
+    .hero p {
+      font-size: 1.25rem;
+      color: var(--text-muted);
+      max-width: 600px;
+      margin: 0 auto 40px;
+    }
+    .hero-cta {
+      display: inline-block;
+      padding: 16px 32px;
+      background: var(--primary);
+      color: white;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 1.1rem;
+      transition: background 0.2s, transform 0.2s;
+    }
+    .hero-cta:hover { background: var(--primary-dark); transform: translateY(-2px); }
+
+    /* Vision */
+    .vision {
+      padding: 60px 0;
+      text-align: center;
+      border-top: 1px solid var(--border);
+    }
+    .vision h2 {
+      font-size: 1.5rem;
+      margin-bottom: 16px;
+      color: var(--accent);
+    }
+    .vision p {
+      font-size: 1.1rem;
+      color: var(--text-muted);
+      max-width: 700px;
+      margin: 0 auto;
+    }
+
+    /* Services */
+    .services {
+      padding: 80px 0;
+    }
+    .services h2 {
+      text-align: center;
+      font-size: 2rem;
+      margin-bottom: 48px;
+    }
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 24px;
+    }
+    .service-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 32px;
+      transition: border-color 0.2s, transform 0.2s;
+    }
+    .service-card:hover {
+      border-color: var(--accent);
+      transform: translateY(-4px);
+    }
+    .service-icon {
+      font-size: 2rem;
+      margin-bottom: 16px;
+    }
+    .service-card h3 {
+      font-size: 1.25rem;
+      margin-bottom: 12px;
+    }
+    .service-card p {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+
+    /* Why Us */
+    .why-us {
+      padding: 80px 0;
+      background: var(--bg-card);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+    .why-us h2 {
+      text-align: center;
+      font-size: 2rem;
+      margin-bottom: 48px;
+    }
+    .benefits {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 32px;
+      text-align: center;
+    }
+    .benefit h3 {
+      font-size: 1.1rem;
+      margin-bottom: 8px;
+      color: var(--accent);
+    }
+    .benefit p {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+
+    /* CTA */
+    .cta {
+      padding: 100px 0;
+      text-align: center;
+    }
+    .cta h2 {
+      font-size: 2rem;
+      margin-bottom: 16px;
+    }
+    .cta p {
+      color: var(--text-muted);
+      margin-bottom: 32px;
+      font-size: 1.1rem;
+    }
+
+    /* Footer */
+    footer {
+      padding: 40px 0;
+      border-top: 1px solid var(--border);
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.9rem;
+    }
+    footer a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    @media (max-width: 600px) {
+      .hero { padding: 60px 0 40px; }
+      .services, .why-us, .cta { padding: 60px 0; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container header-inner">
+      <a href="/" class="logo">Vardhan <span>AI</span></a>
+      <a href="mailto:srivardhanmuchkuri@gmail.com" class="nav-link">Get a Free Demo</a>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <h1>AI Tools for <span>Local Businesses</span></h1>
+      <p>We set up AI-powered phone answering, online ordering, booking, and review management for restaurants and service businesses in Champaign-Urbana.</p>
+      <a href="mailto:srivardhanmuchkuri@gmail.com?subject=Free%20Demo%20Request" class="hero-cta">Book a Free 10-Minute Demo</a>
+    </div>
+  </section>
+
+  <section class="vision">
+    <div class="container">
+      <h2>The Vision</h2>
+      <p>Local businesses lose customers to missed calls, slow replies, and clunky ordering. We fix that with simple AI tools — set up once, managed for you every month. You focus on your craft; we handle the tech.</p>
+    </div>
+  </section>
+
+  <section class="services">
+    <div class="container">
+      <h2>What We Set Up</h2>
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-icon">📞</div>
+          <h3>AI Call Answering</h3>
+          <p>Never miss a call again. Our AI answers 24/7, takes messages, answers FAQs, and books appointments — in your voice and style.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">💬</div>
+          <h3>Missed-Call Text-Back</h3>
+          <p>When you can't pick up, an instant text goes out: "Hey, we saw you called — how can we help?" Keeps leads warm automatically.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">🍽️</div>
+          <h3>Online Ordering</h3>
+          <p>A branded ordering page that pushes orders straight to your POS (Clover, Square, etc.). No tablets to juggle, no commission fees.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">📅</div>
+          <h3>Booking + Reminders</h3>
+          <p>Customers book online, get automatic confirmations and reminders. No more phone tag, no more no-shows.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">⭐</div>
+          <h3>Review Automation</h3>
+          <p>Auto-request reviews from happy customers, auto-reply to Google reviews (good and bad) in your tone. Builds your reputation while you sleep.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">🔄</div>
+          <h3>Lead Follow-Up</h3>
+          <p>New inquiry? They get a friendly follow-up text or email within minutes — not days. Closes more leads, automatically.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="why-us">
+    <div class="container">
+      <h2>Why Work With Us</h2>
+      <div class="benefits">
+        <div class="benefit">
+          <h3>Local & Personal</h3>
+          <p>We're based in Champaign. You can call Vardhan directly — no support tickets, no offshore call centers.</p>
+        </div>
+        <div class="benefit">
+          <h3>Security Background</h3>
+          <p>Vardhan has a Master's in Cybersecurity. Your customer data is handled responsibly — never sold, never sprayed across sketchy apps.</p>
+        </div>
+        <div class="benefit">
+          <h3>Simple Pricing</h3>
+          <p>One-time setup + a flat monthly fee. No surprises, no per-call charges, no hidden costs.</p>
+        </div>
+        <div class="benefit">
+          <h3>We Manage It</h3>
+          <p>This isn't "here's a login, good luck." We set it up, we monitor it, we tweak it. You just see the results.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta">
+    <div class="container">
+      <h2>See It in Action</h2>
+      <p>Book a free 10-minute demo. We'll show you exactly how it works for your business — no pressure, no pitch deck.</p>
+      <a href="mailto:srivardhanmuchkuri@gmail.com?subject=Free%20Demo%20Request" class="hero-cta">Get Your Free Demo</a>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p>Vardhan AI Services · Champaign, IL · <a href="mailto:srivardhanmuchkuri@gmail.com">srivardhanmuchkuri@gmail.com</a></p>
+      <p style="margin-top: 8px;">© 2026 Srivardhan Muchkuri. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
