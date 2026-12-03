@@ -113,6 +113,22 @@
       transform: translateY(-2px);
       box-shadow: 0 10px 40px var(--accent-glow);
     }
+    .nav-links { display: flex; gap: 28px; align-items: center; }
+    .nav-links a { color: var(--text-muted); text-decoration: none; font-size: 0.95rem; font-weight: 500; transition: color 0.2s; }
+    .nav-links a:hover { color: var(--text); }
+    @media (max-width: 680px) { .nav-links { display: none; } }
+
+    /* Vision */
+    .vision { padding: 120px 0; position: relative; }
+    .vision-inner { max-width: 760px; margin: 0 auto; text-align: center; }
+    .vision h2 { font-size: 2.5rem; margin-bottom: 24px; }
+    .vision .lead { font-size: 1.25rem; color: var(--text-muted); line-height: 1.7; }
+    .vision-pillars { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 24px; margin-top: 56px; }
+    .vision-pillar { background: var(--card); border: 1px solid var(--card-border); border-radius: 20px; padding: 32px; text-align: center; transition: transform 0.3s, border-color 0.3s; }
+    .vision-pillar:hover { transform: translateY(-6px); border-color: var(--accent); }
+    .vision-pillar .service-icon { margin: 0 auto 18px; }
+    .vision-pillar h3 { font-size: 1.2rem; margin-bottom: 10px; }
+    .vision-pillar p { color: var(--text-muted); font-size: 0.95rem; line-height: 1.7; }
 
     /* Hero */
     .hero {
@@ -440,6 +456,11 @@
         <span class="logo-icon">⚡</span>
         Vardhan AI
       </a>
+      <div class="nav-links">
+        <a href="#services">Services</a>
+        <a href="#vision">Vision</a>
+        <a href="#how">How It Works</a>
+      </div>
       <a href="mailto:srivardhanmuchkuri@gmail.com?subject=Free%20Demo" class="nav-cta">Get Free Demo</a>
     </div>
   </nav>
@@ -509,9 +530,9 @@
     </div>
   </section>
 
-  <section class="services reveal">
+  <section class="services reveal" id="services">
     <div class="container">
-      <h2>What We Set Up For You</h2>
+      <h2>Our Services</h2>
       <p class="subtitle">One-time setup. We manage it monthly. You see results.</p>
       <div class="services-grid">
         <div class="service-card">
@@ -548,7 +569,34 @@
     </div>
   </section>
 
-  <section class="how reveal">
+  <section class="vision reveal" id="vision">
+    <div class="container">
+      <div class="vision-inner">
+        <div class="hero-badge" style="margin-bottom: 24px;"><span>◆</span> Our Vision</div>
+        <h2>Big-business technology, <span class="highlight">built for Main Street</span></h2>
+        <p class="lead">We believe a neighborhood restaurant, salon, or clinic should never lose a customer to a missed call or an after-hours silence. Our mission is to put practical, always-on AI to work for local owners — so they reclaim their time, delight their customers around the clock, and grow on their own terms.</p>
+      </div>
+      <div class="vision-pillars">
+        <div class="vision-pillar">
+          <div class="service-icon">🤝</div>
+          <h3>Accessible to all</h3>
+          <p>Enterprise-grade automation at a small-business price. No jargon, no lock-in — just tools that pay for themselves.</p>
+        </div>
+        <div class="vision-pillar">
+          <div class="service-icon">📍</div>
+          <h3>Local-first</h3>
+          <p>Based in Champaign-Urbana. Set up in your voice and your brand — and you can always call us directly.</p>
+        </div>
+        <div class="vision-pillar">
+          <div class="service-icon">🔒</div>
+          <h3>Secure by design</h3>
+          <p>Built on a cybersecurity foundation, so your data and your customers' trust stay protected.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="how reveal" id="how">
     <div class="container">
       <h2>How It Works</h2>
       <div class="steps">
