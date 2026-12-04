@@ -2,7 +2,7 @@
 
 Live site: **https://srivardhanmuchkuri.cloud/**
 
-Preview without the 3D background (faster on low-end devices): `?lite`. Previous design archived in `_archive/portfolio-20261204/`.
+Preview without the 3D background (faster on low-end devices): `?lite`.
 
 ## How to update the site (takes 2 minutes, works from any device)
 
