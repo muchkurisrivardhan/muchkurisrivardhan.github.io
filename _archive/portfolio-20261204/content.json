@@ -1,0 +1,130 @@
+{
+  "_help": "EDIT THIS FILE TO UPDATE THE SITE. On github.com: open content.json, click the pencil, edit, Commit changes. Live in ~1 minute. Icons available: network, wifi, shield, code, trophy, cert",
+
+  "achievements": [
+    { "date": "2026-07", "text": "Launched this portfolio — live 3D network-traffic visualization built with Three.js." },
+    { "date": "2025-11", "text": "Published Hawk, a handheld Wi-Fi security research tool, on LinkedIn." },
+    { "date": "2025-05", "text": "Awarded M.S. in Cybersecurity, Eastern Illinois University." },
+    { "date": "2025-05", "text": "Earned grade A on network traffic security analysis capstone (CYB 5900)." }
+  ],
+
+  "projects": [
+    {
+      "title": "Network Traffic Security Analysis — M.S. Capstone (CYB 5900)",
+      "date": "Spring 2025",
+      "icon": "network",
+      "description": "Semester-long project: captured and examined live network traffic to identify anomalous and potentially malicious activity; documented findings with defensive recommendations. Earned grade A.",
+      "tags": ["Wireshark", "Traffic Analysis", "Threat Detection"]
+    },
+    {
+      "title": "Hawk — Handheld Wi-Fi Security Research Tool",
+      "date": "2025",
+      "icon": "wifi",
+      "description": "Pocket-sized e-ink Wi-Fi scanner on embedded Linux (Pwnagotchi-based) with multi-adapter 2.4/5 GHz support, custom Python plugins — passive scanning, capture packaging/export, plugin updater with rollback — plus watchdog/recovery tooling. Tested exclusively on owned lab networks.",
+      "tags": ["Embedded Linux", "Python", "802.11", "Hardware"]
+    },
+    {
+      "title": "gothacked.guru — Indian Cyber Scam Response Guide",
+      "date": "2026",
+      "icon": "shield",
+      "description": "Anonymous guide for scam victims: pick what happened, drill down category → scam → step-by-step guide, and see exactly what evidence to gather and where to file (1930, cybercrime.gov.in). No personal data collected — only aggregate view counters.",
+      "tags": ["TypeScript", "Vite", "Victim Support", "Privacy"],
+      "link": "https://github.com/muchkurisrivardhan/gothacked-guru",
+      "demo": "https://muchkurisrivardhan.github.io/gothacked-guru/"
+    },
+    {
+      "title": "Home Network DNS Hardening & Observability",
+      "date": "2026",
+      "icon": "network",
+      "description": "Pi-hole on a Raspberry Pi filtering DNS for the whole LAN, with a custom regex ad/tracker denylist and my own published blocklists. Includes a Docker Compose upgrade path adding Unbound (private recursive DNS) and Prometheus + Grafana dashboards.",
+      "tags": ["Pi-hole", "DNS", "Unbound", "Prometheus", "Grafana", "Docker"],
+      "link": "https://github.com/muchkurisrivardhan/pihole-homelab"
+    },
+    {
+      "title": "Snapdragon Voice Typing — Offline Dictation for Windows on ARM",
+      "date": "2026",
+      "icon": "code",
+      "description": "Hold a key, speak, release — text is typed into any window with grammar cleaned up. whisper.cpp transcription plus a local llama.cpp grammar pass, compiled natively for Snapdragon X. Fully offline; voice never leaves the machine.",
+      "tags": ["Python", "whisper.cpp", "llama.cpp", "ARM64"],
+      "link": "https://github.com/muchkurisrivardhan/snapdragon-voice-typing"
+    },
+    {
+      "title": "Vantage — Tactical HUD for the Windows Desktop",
+      "date": "2026",
+      "icon": "code",
+      "description": "Two apps built to work together: Beacon, a Spotlight-style Alt+Space launcher (apps, files, system commands, timers, local voice, Claude), and Dotline, wallpaper widgets for life/goal dots, a focus timer, time zones and live flight tracking.",
+      "tags": ["C#", ".NET", "WPF", "Windows"],
+      "link": "https://github.com/muchkurisrivardhan/vantage"
+    },
+    {
+      "title": "Prompt Rewriter — LLM Prompt Linter",
+      "date": "2026",
+      "icon": "code",
+      "description": "Lints and restructures prompts against the official prompting guides from Anthropic, OpenAI, Google and Perplexity, with every finding linked to its source doc. Static page, no server, no tracking; optional AI rewrite sends your own key straight to the provider.",
+      "tags": ["JavaScript", "LLMs", "Privacy-first"],
+      "link": "https://github.com/muchkurisrivardhan/prompt-rewriter",
+      "demo": "https://muchkurisrivardhan.github.io/prompt-rewriter/"
+    },
+    {
+      "title": "ShieldLock — Unlock Animations & Intruder Alert",
+      "date": "2026",
+      "icon": "shield",
+      "description": "Plays an animated reveal of the wallpaper on every Windows unlock, and shows a full-screen UNAUTHORIZED ACCESS alert after a wrong PIN was entered while locked. New wallpapers are detected, rendered to MP4 and pushed to the repo automatically.",
+      "tags": ["C#", "WPF", "Windows Security Events"],
+      "link": "https://github.com/muchkurisrivardhan/shield-lock"
+    },
+    {
+      "title": "PC Cleaner — Windows Junk Remover & RAM Booster",
+      "date": "2022 – 2026",
+      "icon": "code",
+      "description": "Menu-driven Windows 10/11 maintenance tool in a single .bat file: clears temp files, browser caches, crash dumps, old Windows Update files and the Recycle Bin. Runs with a one-line PowerShell or cmd install.",
+      "tags": ["Batch", "Windows", "Automation"],
+      "link": "https://github.com/muchkurisrivardhan/windwos-anti-virus"
+    },
+    {
+      "title": "Raspberry Pi TV Launcher",
+      "date": "2026",
+      "icon": "code",
+      "description": "Full-screen couch menu for a Raspberry Pi 5: Netflix, Prime Video and YouTube in browser kiosk mode, plus VLC and Wi-Fi settings. One setup script; boots straight into the launcher.",
+      "tags": ["Raspberry Pi", "Python", "Linux", "Kiosk"],
+      "link": "https://github.com/muchkurisrivardhan/pi-tv-launcher"
+    },
+    {
+      "title": "MusicSearch — archive.org Audio Search (iOS + Web)",
+      "date": "2026",
+      "icon": "code",
+      "description": "SwiftUI iOS app and single-file web version that search archive.org's audio library. No dependencies or API key; the IPA is built by GitHub Actions for sideloading.",
+      "tags": ["Swift", "SwiftUI", "GitHub Actions"],
+      "link": "https://github.com/muchkurisrivardhan/MusicSearch",
+      "demo": "https://muchkurisrivardhan.github.io/MusicSearch/"
+    },
+    {
+      "title": "Ethical Hacking Lab Work (MIS 4860)",
+      "date": "Fall 2024",
+      "icon": "shield",
+      "description": "Vulnerability scanning and penetration-testing exercises in isolated lab environments using Nmap and Wireshark; documented exploited weaknesses and mitigations.",
+      "tags": ["Nmap", "Pentesting", "Vuln Assessment"]
+    },
+    {
+      "title": "B.Tech Capstone — Web Application Development",
+      "date": "2022 – 2023",
+      "icon": "code",
+      "description": "Designed and built a web application across a two-semester capstone at JNTU/SRIIT. Earned A+ in both phases — the highest grades of the degree.",
+      "tags": ["Java", "Back-end", "SQL"]
+    }
+  ],
+
+  "skills": {
+    "Security": ["Incident Response", "Network Traffic Analysis", "Vulnerability Assessment", "Penetration Testing (lab)", "Security Monitoring", "Wi-Fi / 802.11 Research", "DNS Filtering & Privacy Hardening", "IoT Device Hardening", "Cyber Fraud Response"],
+    "Networking & Infrastructure": ["Pi-hole", "Unbound DNS", "Docker Compose", "Prometheus", "Grafana", "Raspberry Pi", "Linux Administration", "SSH", "Home-lab Networking"],
+    "Languages": ["Python", "C#", "Java", "TypeScript", "JavaScript", "Swift", "SQL", "PowerShell", "Bash", "Batch"],
+    "Frameworks & Platforms": [".NET / WPF", "Windows Desktop Apps", "SwiftUI", "iOS / CarPlay", "Vite", "Three.js", "LG webOS Apps", "Back-end Web Dev"],
+    "AI & LLMs": ["whisper.cpp", "llama.cpp", "Local / On-device AI", "Prompt Engineering", "LLM API Integration", "Knowledge Ingestion & Search"],
+    "Tools": ["Wireshark", "Nmap", "Git", "GitHub Actions CI", "GitHub Pages", "ADB", "Linux CLI", "Obsidian"]
+  },
+
+  "certifications": [
+    { "name": "Introduction to Cybersecurity Tools & Cyber Attacks", "source": "Coursera — Credly-verified" },
+    { "name": "Google Data Analytics — 4 courses completed", "source": "Coursera — Foundations · Ask Questions · Prepare Data · Analyze Data" }
+  ]
+}

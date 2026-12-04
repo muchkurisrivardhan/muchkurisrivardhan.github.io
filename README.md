@@ -1,6 +1,8 @@
 # muchkurisrivardhan.github.io
 
-Live site: **https://muchkurisrivardhan.github.io/**
+Live site: **https://srivardhanmuchkuri.cloud/**
+
+Preview without the 3D background (faster on low-end devices): `?lite`. Previous design archived in `_archive/portfolio-20261204/`.
 
 ## How to update the site (takes 2 minutes, works from any device)
 
@@ -29,6 +31,8 @@ Add a block at the TOP of the `"projects"` list:
   "title": "PCAP-Triage — SOC Triage CLI",
   "date": "2026",
   "icon": "network",
+  "category": "security",
+  "featured": true,
   "description": "One or two sentences about what it does.",
   "tags": ["Python", "Scapy", "Detection"],
   "link": "https://github.com/muchkurisrivardhan/pcap-triage",
@@ -37,6 +41,8 @@ Add a block at the TOP of the `"projects"` list:
 ```
 
 Icons available: `network`, `wifi`, `shield`, `code`, `trophy`, `cert`
+
+`category` (one of `security`, `infra`, `ai`, `apps`) drives the filter buttons. Add `"featured": true` to show a project as a big numbered case file in **Selected work** (keep it to 3–5).
 
 `link` (source button) and `demo` (live button) are optional; leave them out if there is none.
 
