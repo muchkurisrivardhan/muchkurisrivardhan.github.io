@@ -58,9 +58,7 @@
         "Vite",
         "Victim Support",
         "Privacy"
-      ],
-      "link": "https://github.com/muchkurisrivardhan/gothacked-guru",
-      "demo": "https://muchkurisrivardhan.github.io/gothacked-guru/"
+      ]
     },
     {
       "title": "Home Network DNS Hardening & Observability",
@@ -76,8 +74,7 @@
         "Prometheus",
         "Grafana",
         "Docker"
-      ],
-      "link": "https://github.com/muchkurisrivardhan/pihole-homelab"
+      ]
     },
     {
       "title": "Snapdragon Voice Typing — Offline Dictation for Windows on ARM",
@@ -90,22 +87,38 @@
         "whisper.cpp",
         "llama.cpp",
         "ARM64"
-      ],
-      "link": "https://github.com/muchkurisrivardhan/snapdragon-voice-typing"
+      ]
     },
     {
-      "title": "Vantage — Tactical HUD for the Windows Desktop",
+      "title": "NovaShield HUD — Tactical HUD for the Windows Desktop",
       "date": "2026",
       "icon": "code",
       "category": "apps",
-      "description": "Two apps built to work together: Beacon, a Spotlight-style Alt+Space launcher (apps, files, system commands, timers, local voice, Claude), and Dotline, wallpaper widgets for life/goal dots, a focus timer, time zones and live flight tracking.",
+      "description": "A gunmetal-and-amber HUD layer for Windows: Beacon, a Spotlight-style Alt+Space launcher (apps, files, system commands, timers, plain-English sentences, local voice, Claude), and Dotline, wallpaper widgets for life/goal dots, a focus timer, time zones and live flight tracking. Also includes Nova, a local-AI desktop assistant, Prompt Ring and a drag-and-drop file converter.",
       "tags": [
         "C#",
         ".NET",
         "WPF",
-        "Windows"
+        "Windows",
+        "Local AI"
       ],
-      "link": "https://github.com/muchkurisrivardhan/vantage"
+      "link": "https://github.com/muchkurisrivardhan/NovaShieldHUD",
+      "demo": "https://srivardhanmuchkuri.cloud/NovaShieldHUD/"
+    },
+    {
+      "title": "EdgeRail for Trackpad — Edge & Corner Controls for Windows 11",
+      "date": "2026",
+      "icon": "code",
+      "category": "apps",
+      "description": "Turns the edges and corners of a Windows 11 precision trackpad into controls: volume, brightness, scrolling and app switching along the edges, and drawn letters in a corner to open apps. Native x64 and ARM64 (Snapdragon) builds; no network code, nothing collected.",
+      "tags": [
+        "C#",
+        ".NET",
+        "WPF",
+        "Windows 11",
+        "ARM64"
+      ],
+      "link": "https://github.com/muchkurisrivardhan/EdgeRail-for-Trackpad"
     },
     {
       "title": "Prompt Rewriter — LLM Prompt Linter",
@@ -117,9 +130,7 @@
         "JavaScript",
         "LLMs",
         "Privacy-first"
-      ],
-      "link": "https://github.com/muchkurisrivardhan/prompt-rewriter",
-      "demo": "https://muchkurisrivardhan.github.io/prompt-rewriter/"
+      ]
     },
     {
       "title": "ShieldLock — Unlock Animations & Intruder Alert",
@@ -131,8 +142,7 @@
         "C#",
         "WPF",
         "Windows Security Events"
-      ],
-      "link": "https://github.com/muchkurisrivardhan/shield-lock"
+      ]
     },
     {
       "title": "PC Cleaner — Windows Junk Remover & RAM Booster",
@@ -158,8 +168,7 @@
         "Python",
         "Linux",
         "Kiosk"
-      ],
-      "link": "https://github.com/muchkurisrivardhan/pi-tv-launcher"
+      ]
     },
     {
       "title": "MusicSearch — archive.org Audio Search (iOS + Web)",
@@ -171,9 +180,7 @@
         "Swift",
         "SwiftUI",
         "GitHub Actions"
-      ],
-      "link": "https://github.com/muchkurisrivardhan/MusicSearch",
-      "demo": "https://muchkurisrivardhan.github.io/MusicSearch/"
+      ]
     },
     {
       "title": "Ethical Hacking Lab Work (MIS 4860)",
